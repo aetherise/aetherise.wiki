@@ -2,9 +2,9 @@
 - Filter data sheets
 - Display raw data
 - Data reduction
-- Calculation of theorytical signal using Lorentz ether theory
+- Calculation of the theoretical signal using Lorentz ether theory
 - Signal extraction
-- Curve fitting (optional Minuit2 support)
+- Curve fitting (optional [Minuit2](https://github.com/root-project/root/tree/master/math/minuit2) support)
 - Fast console tool
 - Supports Windows and Linux
 
