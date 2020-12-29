@@ -23,8 +23,8 @@
 [[images/example_plot_reduce.png]]
 
 ### Difference signal extraction
-`aetherise -single -ignore all dcm/csv/*.csv -month [9,9] -no [53,54] -reduce -aggregate mean -csv > data.csv`
-`aetherise -single -ignore all dcm/csv/*.csv -month [9,9] -no [49,50] -reduce -aggregate mean -data data.csv -subtract_data > s.dat`
+`aetherise -single -ignore all dcm/csv/*.csv -month [9,9] -no [53,54] -reduce -aggregate mean -csv > data.csv`  
+`aetherise -single -ignore all dcm/csv/*.csv -month [9,9] -no [49,50] -reduce -aggregate mean -data data.csv -subtract_data > s.dat`  
 `plot_signal.sh s.dat`
 
 [[images/example_plot_diff_signal.png]]
