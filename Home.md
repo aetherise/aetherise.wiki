@@ -11,9 +11,9 @@
 ### Directory structure
 - `aetherise/` Source code of *aetherise*
 - `dcm/` Everything related to Miller's experiments
-    - `data_sheets.ods` Libre Office table containing the main stats of all data sheets
+    - `data_sheets.ods` Libre Office table containing the main statistics of all data sheets
     - `data_sheets.pdf` Generated PDF of `data_sheets.ods`
-    - `Millers_notes.txt` Miller's experimental log
+    - `Millers_notes.txt` Miller's experiment log
 - `dcm/csv/` CSV files of the data sheets
 - `/`
     - `plot_*.sh` Linux scripts to display data using Gnuplot
