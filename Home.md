@@ -8,6 +8,10 @@
 - Fast console tool
 - Supports Windows and Linux
 
+### Requirements & Recommendations
+- Designed to run in the console in an UTF-8 encoded environment
+- Will work with any encoding which has a ASCII subset
+
 ### Directory structure
 - `aetherise/` Source code of *aetherise*
 - `dcm/` Everything related to Miller's experiments
